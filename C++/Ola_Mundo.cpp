@@ -1,33 +1,33 @@
 #include <iostream>
 
 /*
-Iostream é uma biblioteca
+Iostream ï¿½ uma biblioteca
 I - vem de Input (Entrada)
-O - vem de Output (Saída)
+O - vem de Output (Saï¿½da)
 */
 
-#include <locale.h> //Para usar acento: ´´``^^~~...
+#include <locale.h> //Para usar acento: ï¿½ï¿½``^^~~...
 
 using namespace std;
 
 /*
 Importando todos os identificadores do NameSpace STD para usar o cout e endl
-O Namespace é uma organização de pastas, nada além disso.
+O Namespace ï¿½ uma organizaï¿½ï¿½o de pastas, nada alï¿½m disso.
 */
 
 int main(){
 	
 /*
-Todo o programa em C++ tem uma e somente uma função principal que é a função "MAIN"
+Todo o programa em C++ tem uma e somente uma funï¿½ï¿½o principal que ï¿½ a funï¿½ï¿½o "MAIN"
 */
 	
-	setlocale(LC_ALL, "");
+	setlocale(LC_ALL, "Portuguese");
 	
-	cout << "\nOlá, Mundo!!! ^U^ \n" << endl;
+	cout << "\nOlï¿½, Mundo!!! ^U^ \n" << endl;
 
 	cout << "Hello, WORLD!!! \nI'm BPrestes-Engineer (^^)" << endl;
 
-	//A função main diz que retornar um inteiro, então colocamos o 0 como um tipo de retorno
+	//A funï¿½ï¿½o main diz que retornar um inteiro, entï¿½o colocamos o 0 como um tipo de retorno
 	;return 0;	
 	
 }
