@@ -18,7 +18,7 @@ int main(){
 	cout << "\n4 - Verde";
 	cout << "\n5 - Azul";
 	cout << "\n6 - Branco";
-	cout << "\n7 - Roxo";
+	cout << "\n7 - Roxo\n\n";
 	cin >> numero_cor;
 
 	switch(numero_cor){
@@ -47,6 +47,8 @@ int main(){
 			cout << "\nNúmero inválido! Digite um número de 1 a 7.";
 	}
 	
+	endl;
+
 	//-------------------------------------------------------------------------------------------
 	
 	system("pause");
