@@ -47,8 +47,7 @@ int main(){
 			cout << "\nNúmero inválido! Digite um número de 1 a 7.";
 	}
 	
-	endl;
-
+	cout << "\n\n";
 	//-------------------------------------------------------------------------------------------
 	
 	system("pause");
